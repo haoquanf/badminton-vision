@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "badminton-vision"
+version = "0.1.0"
+description = "从羽毛球比赛视频中提取战术与技术细节，生成教学教材的计算机视觉与机器学习工具链"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "opencv-python>=4.6",
+    "scikit-learn>=1.1",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+# 深度学习模型（球员检测 YOLO、羽毛球 TrackNet、姿态估计 RTMPose 等），按需安装
+deep = [
+    "torch>=2.0",
+    "ultralytics>=8.0",
+    "rtmlib>=0.0.13",
+]
+dev = ["pytest>=7"]
+
+[project.scripts]
+badminton-vision = "badminton_vision.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# 数据与输出（视频体积大，不进仓库）
+data/
+outputs/
+out/
+*.mp4
+*.avi
+*.mov
+weights/
+*.pt
+*.onnx

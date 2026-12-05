@@ -1,0 +1,6 @@
+{
+  "1": {"name": "近端男选手", "gender": "M", "side": "near"},
+  "2": {"name": "近端女选手", "gender": "F", "side": "near"},
+  "3": {"name": "远端男选手", "gender": "M", "side": "far"},
+  "4": {"name": "远端女选手", "gender": "F", "side": "far"}
+}
